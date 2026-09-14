@@ -1,0 +1,1 @@
+Approve all briefs in output/briefs that are ready, then run the blog-producer agent for every approved brief and wait for each draft to finish. Verify the files exist and list them.
